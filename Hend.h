@@ -1,5 +1,5 @@
 #pragma once
-// Student A module: shared interface, bird and slingshot.
+// Hend module: shared interface, bird and slingshot.
 #include "raylib.h"
 #include <cmath>
 
