@@ -1,6 +1,6 @@
 #pragma once
-// Student B module: forest, scoring, obstacles, targets and level.
-#include "StudentA.h"
+// Maryam module: forest, scoring, obstacles, targets and level.
+#include "Hend.h"
 
 inline void DrawForest() {
     ClearBackground(Color{12,20,43,255});
