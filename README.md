@@ -29,17 +29,17 @@ Owl Rescue is a 2D slingshot game developed using C++ and Raylib for Programming
 
 1. Install Visual Studio and Raylib 5.5.
 2. Configure Raylib in the C++ project.
-3. Add StudentA.h, StudentB.h, and OwlRescue.cpp.
+3. Add Hend.h, Maryam.h, and OwlRescue.cpp.
 4. Copy the assets folder into the working directory.
 5. Build and run the project.
 
 ## Team Responsibilities
 
-Student A: Bird movement, slingshot, gravity, and speed boost.
+Hend: Bird movement, slingshot, gravity, and speed boost.
 
-Student B: Blocks, targets, collision detection, scoring, and special crow.
+Maryam: Blocks, targets, collision detection, scoring, and special crow.
 
-Both students: Integration, testing, debugging, and documentation.
+Both Hend & Maryam: Integration, testing, debugging, and documentation.
 
 ## AI Use
 
